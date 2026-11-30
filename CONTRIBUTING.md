@@ -22,32 +22,29 @@ Thank you for contributing to the SumaqAgro landing page! This document defines 
 
 ## Project Structure
 
-The landing page uses HTML, CSS, and JavaScript.
+The landing page uses HTML, CSS, and JavaScript. All publicly served files are located in `public/`, including the main page, shared HTML partials, legal pages, and assets.
 
-```text
-sumaqAgro-landing-page/
-├── public/
-│   ├── assets/
-│   │   ├── css/
-│   │   │   └── styles.css
-│   │   ├── fonts/
-│   │   ├── images/
-│   │   └── js/
-│   │       ├── i18n/
-│   │       │   ├── en.js
-│   │       │   └── es.js
-│   │       └── script.js
-│   └── sections/
-│       ├── cookie.html
-│       ├── policy.html
-│       └── service.html
-├── .gitignore
-├── CHANGELOG.md
-├── CONTRIBUTING.md
-├── index.html
-├── package.json
-└── README.md
-```
+| Path | Responsibility |
+| :--- | :--- |
+| `public/index.html` | Main landing page. |
+| `public/_header.html` | Shared header and navigation. |
+| `public/_footer.html` | Shared footer and links. |
+| `public/404.html` | Custom not-found page. |
+| `public/cookie.html` | Cookie Policy. |
+| `public/policy.html` | Privacy Policy. |
+| `public/service.html` | Terms of Service. |
+| `public/assets/styles/styles.css` | Shared styles, layouts, and responsive rules. |
+| `public/assets/scripts/script.js` | Shared partial loading, navigation, language selection, pricing, and video interactions. |
+| `public/assets/scripts/i18n/` | English and Spanish translation dictionaries. |
+| `public/assets/fonts/` | Locally hosted fonts. |
+| `public/assets/images/` | Logos, screenshots, photographs, and preview images. |
+| `public/assets/images/svg/` | SVG graphics and icons. |
+| `CHANGELOG.md` | Release history. |
+| `CONTRIBUTING.md` | Contribution guidelines. |
+| `LICENSE.md` | Project license. |
+| `README.md` | Project overview and setup instructions. |
+
+Keep shared navigation changes in `_header.html` and `_footer.html`. Place legal pages directly inside `public/` and use the existing asset directories instead of creating duplicate `css/`, `js/`, `pages/`, or `sections/` folders.
 
 ### Responsibilities
 
