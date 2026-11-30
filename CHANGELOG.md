@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+
+## [4.0.0] - 2026-11-29
+
+### Fixed
+
+- Updated the About the Product YouTube video and its preview image.
+- Updated the About the Team YouTube video.
+- Aligned the footer YouTube link with the current product demonstration video.
+
+
+
 ## [3.0.0] - 2026-10-10
 
 ### Added
